@@ -12,27 +12,27 @@
   
         <text x="16" y="70" class="lang">Python</text>
         <rect x="120" y="58" width="280" height="12" rx="6" fill="#22293B"/>
-        <rect x="120" y="58" width="151.3" height="12" rx="6" fill="#E59A3A" opacity="1.00"/>
-        <text x="404" y="70" text-anchor="end" class="pct">54.0%</text>
+        <rect x="120" y="58" width="148.9" height="12" rx="6" fill="#E59A3A" opacity="1.00"/>
+        <text x="404" y="70" text-anchor="end" class="pct">53.2%</text>
 
         <text x="16" y="104" class="lang">Jupyter Notebook</text>
         <rect x="120" y="92" width="280" height="12" rx="6" fill="#22293B"/>
-        <rect x="120" y="92" width="101.6" height="12" rx="6" fill="#E59A3A" opacity="0.91"/>
-        <text x="404" y="104" text-anchor="end" class="pct">36.3%</text>
+        <rect x="120" y="92" width="100.0" height="12" rx="6" fill="#E59A3A" opacity="0.91"/>
+        <text x="404" y="104" text-anchor="end" class="pct">35.7%</text>
 
-        <text x="16" y="138" class="lang">Java</text>
+        <text x="16" y="138" class="lang">TypeScript</text>
         <rect x="120" y="126" width="280" height="12" rx="6" fill="#22293B"/>
-        <rect x="120" y="126" width="10.9" height="12" rx="6" fill="#E59A3A" opacity="0.82"/>
-        <text x="404" y="138" text-anchor="end" class="pct">3.9%</text>
+        <rect x="120" y="126" width="14.0" height="12" rx="6" fill="#E59A3A" opacity="0.82"/>
+        <text x="404" y="138" text-anchor="end" class="pct">5.0%</text>
 
-        <text x="16" y="172" class="lang">TypeScript</text>
+        <text x="16" y="172" class="lang">Java</text>
         <rect x="120" y="160" width="280" height="12" rx="6" fill="#22293B"/>
-        <rect x="120" y="160" width="9.7" height="12" rx="6" fill="#E59A3A" opacity="0.73"/>
-        <text x="404" y="172" text-anchor="end" class="pct">3.5%</text>
+        <rect x="120" y="160" width="10.7" height="12" rx="6" fill="#E59A3A" opacity="0.73"/>
+        <text x="404" y="172" text-anchor="end" class="pct">3.8%</text>
 
         <text x="16" y="206" class="lang">PHP</text>
         <rect x="120" y="194" width="280" height="12" rx="6" fill="#22293B"/>
-        <rect x="120" y="194" width="4.2" height="12" rx="6" fill="#E59A3A" opacity="0.63"/>
+        <rect x="120" y="194" width="4.1" height="12" rx="6" fill="#E59A3A" opacity="0.63"/>
         <text x="404" y="206" text-anchor="end" class="pct">1.5%</text>
 
         <text x="16" y="240" class="lang">CSS</text>
